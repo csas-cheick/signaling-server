@@ -1,0 +1,26 @@
+{
+  "name": "fadakcare-signaling-server",
+  "version": "1.0.0",
+  "description": "Serveur de signalisation WebSocket pour la télémedecine FadakCare",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "uuid": "^9.0.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "keywords": [
+    "webrtc",
+    "signaling",
+    "websocket",
+    "telemedecine"
+  ],
+  "author": "FadakCare Team",
+  "license": "MIT"
+}
